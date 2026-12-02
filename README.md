@@ -4,9 +4,9 @@
 
 📍 Necochea, Buenos Aires, Argentina · Disponible para trabajo remoto o presencial en mi localidad
 
-[![LinkedIn](https://www.linkedin.com/in/jonathan-fructuoso/)
-[![Email](Jonyfructuoso@gmail.com)
-[![Instagram](https://www.instagram.com/jonyfructuoso/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jonathanfructuoso-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-fructuoso/)
+[![Email](https://img.shields.io/badge/Email-jonyfructuoso%40gmail.com-D14836?logo=gmail&logoColor=white)](jonyfructuoso@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-jonyfructuoso-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/jonyfructuoso/)
 
 ---
 
