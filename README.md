@@ -49,7 +49,7 @@ En este repositorio están los **certificados** que respaldan esa formación, or
 | Título | Institución | Estado |
 |---|---|---|
 | Técnico Superior en Marketing Digital | ISIV | Título en trámite |
-| Proyecto Final de la Carrera | [Ver](https://github.com/jonyfructuoso-cmd/Certificados/blob/main/Proyecto%20Final/Dossier%20Maestro%20Integrador%20-%20Jonathan%20Fructuoso.pdf) |
+| Proyecto Final de la Carrera | ISIV | [Ver](https://github.com/jonyfructuoso-cmd/Certificados/blob/main/Proyecto%20Final/Dossier%20Maestro%20Integrador%20-%20Jonathan%20Fructuoso.pdf) |
 
 ### 📣 [Marketing Digital](01-marketing-digital/) — 5 certificados
 
